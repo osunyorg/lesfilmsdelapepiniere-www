@@ -291,6 +291,10 @@ from = "/actualites/film-lie/4801-nuits/index.html"
 to = "/ressources/film-lie/4801-nuits/"
 
 [[redirects]]
+from = "/nicole-nicole-primee-au-festival-les-ecrans-documentaires-val-de-marne-qui-fetait-sa-30e-edition/index.html"
+to = "/actualites/nicole-nicole-primee-au-festival-les-ecrans-documentaires-val-de-marne-qui-fetait-sa-30e-edition/"
+
+[[redirects]]
 from = "/actualites/2026-06-19-journal-de-cuisine-4801/index.html"
 to = "/ressources/2026-06-19-journal-de-cuisine-4801/"
 
